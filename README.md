@@ -2,7 +2,7 @@
 
 <p align="center">
   Hello, my name is Benjamim, but I prefer to be called Hapistello.<br />
-  I'm 17 years old, and I am a student of logic, systems, and strategy.<br /><br />
+  I'm 18 years old, and I am a student of logic, systems, and strategy.<br /><br />
   I enjoy understanding how things work beneath the surface<br />
   and turning ideas into structured solutions.<br /><br />
   Focused on <strong>programming</strong>, <strong>automation</strong>, and <strong>problem-solving</strong>,<br />
